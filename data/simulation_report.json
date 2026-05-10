@@ -1,0 +1,128 @@
+{
+  "simulation_id": "1e84958f-7d06-4f07-b175-21e865bac39a",
+  "currency": "USD",
+  "parameters": {
+    "goal_description": "I want to take a  vacation next month",
+    "one_time_expense": 1000.0,
+    "one_time_expense_month": 1,
+    "recurring_expense_delta": 0.0,
+    "recurring_income_delta": 0.0,
+    "starting_month": 1
+  },
+  "feasibility": "impossible",
+  "simulated_points": [
+    {
+      "month_index": 1,
+      "month_label": "Month 1",
+      "original_cashflow": -1619.21,
+      "simulated_cashflow": -2619.21,
+      "original_cumulative": -1619.21,
+      "simulated_cumulative": -2619.21,
+      "is_negative": true
+    },
+    {
+      "month_index": 2,
+      "month_label": "Month 2",
+      "original_cashflow": -1641.6,
+      "simulated_cashflow": -1641.6,
+      "original_cumulative": -3260.8,
+      "simulated_cumulative": -4260.8099999999995,
+      "is_negative": true
+    },
+    {
+      "month_index": 3,
+      "month_label": "Month 3",
+      "original_cashflow": -1664.06,
+      "simulated_cashflow": -1664.06,
+      "original_cumulative": -4924.86,
+      "simulated_cumulative": -5924.869999999999,
+      "is_negative": true
+    },
+    {
+      "month_index": 4,
+      "month_label": "Month 4",
+      "original_cashflow": -1686.59,
+      "simulated_cashflow": -1686.59,
+      "original_cumulative": -6611.45,
+      "simulated_cumulative": -7611.459999999999,
+      "is_negative": true
+    },
+    {
+      "month_index": 5,
+      "month_label": "Month 5",
+      "original_cashflow": -1709.18,
+      "simulated_cashflow": -1709.18,
+      "original_cumulative": -8320.63,
+      "simulated_cumulative": -9320.64,
+      "is_negative": true
+    },
+    {
+      "month_index": 6,
+      "month_label": "Month 6",
+      "original_cashflow": -1731.84,
+      "simulated_cashflow": -1731.84,
+      "original_cumulative": -10052.47,
+      "simulated_cumulative": -11052.48,
+      "is_negative": true
+    },
+    {
+      "month_index": 7,
+      "month_label": "Month 7",
+      "original_cashflow": -1754.57,
+      "simulated_cashflow": -1754.57,
+      "original_cumulative": -11807.04,
+      "simulated_cumulative": -12807.05,
+      "is_negative": true
+    },
+    {
+      "month_index": 8,
+      "month_label": "Month 8",
+      "original_cashflow": -1777.37,
+      "simulated_cashflow": -1777.37,
+      "original_cumulative": -13584.41,
+      "simulated_cumulative": -14584.419999999998,
+      "is_negative": true
+    },
+    {
+      "month_index": 9,
+      "month_label": "Month 9",
+      "original_cashflow": -1800.24,
+      "simulated_cashflow": -1800.24,
+      "original_cumulative": -15384.65,
+      "simulated_cumulative": -16384.66,
+      "is_negative": true
+    },
+    {
+      "month_index": 10,
+      "month_label": "Month 10",
+      "original_cashflow": -1823.17,
+      "simulated_cashflow": -1823.17,
+      "original_cumulative": -17207.83,
+      "simulated_cumulative": -18207.83,
+      "is_negative": true
+    },
+    {
+      "month_index": 11,
+      "month_label": "Month 11",
+      "original_cashflow": -1846.18,
+      "simulated_cashflow": -1846.18,
+      "original_cumulative": -19054.01,
+      "simulated_cumulative": -20054.010000000002,
+      "is_negative": true
+    },
+    {
+      "month_index": 12,
+      "month_label": "Month 12",
+      "original_cashflow": -1869.25,
+      "simulated_cashflow": -1869.25,
+      "original_cumulative": -20923.26,
+      "simulated_cumulative": -21923.260000000002,
+      "is_negative": true
+    }
+  ],
+  "executive_summary": "Deterministic calculation completed. No LLM synthesis available.",
+  "recommendations": [
+    "Review the monthly breakdown to ensure cumulative cashflow remains positive."
+  ],
+  "generated_at": "2026-04-30T15:27:53.279622+00:00"
+}

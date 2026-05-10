@@ -1,0 +1,30 @@
+{
+  "discretionary_overspend_threshold": 500.0,
+  "conservative_savings_percentage": 0.15,
+  "price_spike_multiplier": 1.20,
+  "discretionary_income_ratio_warning": 0.40,
+  "essential_income_ratio_warning": 0.60,
+  "emergency_fund_default_ratio": 0.20,
+  "savings_from_positive_cashflow_low_risk": 0.50,
+  "savings_from_positive_cashflow_medium_risk": 0.30,
+  "savings_from_positive_cashflow_high_risk": 0.10,
+  "discretionary_cut_when_cashflow_negative": 0.25,
+  "discretionary_cut_when_overspending": 0.15,
+  "subscription_review_threshold": 50.0,
+  "forecasting": {
+    "forecast_horizons_months": [3, 6, 12],
+    "conservative_income_multiplier": 0.90,
+    "baseline_income_multiplier": 1.00,
+    "optimistic_income_multiplier": 1.05,
+    "conservative_expense_multiplier": 1.10,
+    "baseline_expense_multiplier": 1.00,
+    "optimistic_expense_multiplier": 0.95,
+    "default_inflation_monthly_rate": 0.003,
+    "discretionary_volatility_buffer": 0.10,
+    "essential_volatility_buffer": 0.04,
+    "business_expense_volatility_buffer": 0.08,
+    "emergency_cash_min_months": 1,
+    "cashflow_warning_threshold": 0,
+    "low_surplus_warning_ratio": 0.05
+  }
+}

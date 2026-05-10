@@ -1,0 +1,55 @@
+{
+  "plan_id": "budget_fallback_20260426192212",
+  "period_start": "2025-11-02",
+  "period_end": "2026-02-07",
+  "currency": "USD",
+  "current_monthly_income": 5845.0,
+  "current_monthly_expenses": 7441.88,
+  "current_monthly_cashflow": -1596.88,
+  "recommended_monthly_expenses": 7441.88,
+  "recommended_monthly_savings": 0.0,
+  "recommended_emergency_fund_contribution": 0.0,
+  "budget_health_score": {
+    "score": 70,
+    "risk_level": "medium",
+    "positive_factors": [
+      "Manageable discretionary spending",
+      "No obvious money leaks detected"
+    ],
+    "negative_factors": [
+      "Negative monthly cashflow"
+    ],
+    "explanation": "Based on your cashflow and spending ratios, your budget health is good."
+  },
+  "category_plans": [
+    {
+      "category": "Unknown",
+      "current_monthly_spend": 7441.88,
+      "recommended_monthly_limit": 7441.88,
+      "difference": 0.0,
+      "priority": "important",
+      "reasoning": "Current spending level"
+    }
+  ],
+  "savings_targets": [],
+  "action_items": [
+    {
+      "action_id": "act_e8e626",
+      "action_type": "cut_expense",
+      "title": "Repair Negative Cashflow",
+      "explanation": "You are spending more than you earn. Immediate cuts to discretionary spending are required.",
+      "related_transaction_ids": [],
+      "estimated_monthly_impact": 1596.88,
+      "estimated_annual_impact": 19162.56,
+      "priority": "essential",
+      "risk_level": "critical",
+      "action_steps": [
+        "Freeze non-essential spending",
+        "Review all subscriptions"
+      ],
+      "disclaimer": "This is an urgent recommendation based on data provided."
+    }
+  ],
+  "executive_summary": "This is a deterministic fallback budget plan generated because the LLM analysis failed or was bypassed. It contains basic calculated limits and heuristics.",
+  "generated_at": "2026-04-26T19:22:12.249946Z"
+}

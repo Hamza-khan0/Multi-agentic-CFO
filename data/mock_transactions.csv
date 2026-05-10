@@ -1,0 +1,81 @@
+date,description,amount,currency,account,merchant,transaction_type
+2026-01-01,Salary Corp,5000.0,USD,Checking,Salary Corp,income
+2026-01-15,Freelance Client A,800.0,USD,Checking,Client A,income
+2026-01-20,Amazon Refund,45.0,USD,Credit Card,Amazon,refund
+2026-01-02,Apartment Rent,-1500.0,USD,Checking,Apartment Management,expense
+2026-01-05,City Water,-45.0,USD,Checking,City Water,expense
+2026-01-06,Edison Electric,-90.0,USD,Checking,Edison Electric,expense
+2026-01-07,Comcast Internet,-80.0,USD,Checking,Comcast,expense
+2026-01-08,Geico Auto Insurance,-120.0,USD,Checking,Geico,expense
+2026-01-09,AT&T Wireless,-75.0,USD,Checking,AT&T,expense
+2026-01-10,Whole Foods,-113.94267984578838,USD,Checking,Whole Foods,expense
+2026-01-15,Whole Foods,-52.501075522266696,USD,Checking,Whole Foods,expense
+2026-01-20,Whole Foods,-77.50293183691193,USD,Checking,Whole Foods,expense
+2026-01-25,Whole Foods,-72.32107381488228,USD,Checking,Whole Foods,expense
+2026-01-02,Netflix,-15.99,USD,Credit Card,Netflix,expense
+2026-01-03,Spotify,-10.99,USD,Credit Card,Spotify,expense
+2026-01-12,AMC Theatres,-35.0,USD,Credit Card,AMC,expense
+2026-01-24,Starbucks,-6.024951761715075,USD,Credit Card,Starbucks,expense
+2026-01-24,Starbucks,-13.921795677048454,USD,Credit Card,Starbucks,expense
+2026-01-03,Starbucks,-10.904925124490397,USD,Credit Card,Starbucks,expense
+2026-01-02,Starbucks,-5.297972194380703,USD,Credit Card,Starbucks,expense
+2026-01-07,Starbucks,-7.326608933907396,USD,Credit Card,Starbucks,expense
+2026-01-15,Steam Games,-59.99,USD,Credit Card,Steam,expense
+2026-01-18,Zara Clothing,-120.5,USD,Credit Card,Zara,expense
+2026-01-01,Notion,-10.0,USD,Credit Card,Notion,expense
+2026-01-02,ChatGPT Plus,-20.0,USD,Credit Card,OpenAI,expense
+2026-01-03,GitHub,-4.0,USD,Credit Card,GitHub,expense
+2026-01-04,AWS,-45.67,USD,Credit Card,AWS,expense
+2026-01-05,Canva,-12.99,USD,Credit Card,Canva,expense
+2026-01-06,Adobe Creative Cloud,-54.99,USD,Credit Card,Adobe,expense
+2026-01-07,Namecheap Domain,-15.0,USD,Credit Card,Namecheap,expense
+2026-01-08,Staples Office,-35.0,USD,Credit Card,Staples,expense
+2026-01-10,Apple Store Hardware,-1200.0,USD,Credit Card,Apple,expense
+2026-01-15,Vanguard Deposit,-500.0,USD,Checking,Vanguard,transfer
+2026-01-16,Savings Transfer,-200.0,USD,Checking,Savings,transfer
+2026-01-17,Coinbase Crypto,-100.0,USD,Checking,Coinbase,transfer
+2026-01-20,Uber Rides,-25.5,USD,Credit Card,Uber,expense
+2026-01-20,Uber Rides,-25.5,USD,Credit Card,Uber,expense
+2025-11-02,Netflix,-15.99,USD,Credit Card,Netflix,expense
+2025-12-02,Netflix,-15.99,USD,Credit Card,Netflix,expense
+2026-02-02,Netflix,-20.99,USD,Credit Card,Netflix,expense
+2026-01-22,Gucci Store,-850.0,USD,Credit Card,Gucci,expense
+2026-01-25,WWW.UNKNOWN-CHARGE.COM,-49.99,USD,Credit Card,Unknown,expense
+2025-11-07,Comcast Internet,-80.0,USD,Checking,Comcast,expense
+2025-12-07,Comcast Internet,-80.0,USD,Checking,Comcast,expense
+2026-02-07,Comcast Internet,-150.0,USD,Checking,Comcast,expense
+2026-01-28,Olive Garden,-65.2,USD,Credit Card,Olive Garden,expense
+2026-01-28,Olive Garden,-65.2,USD,Credit Card,Olive Garden,expense
+2026-01-20,McDonalds,-9.89,USD,Credit Card,McDonalds,expense
+2026-01-23,CVS Pharmacy,-24.8,USD,Credit Card,CVS Pharmacy,expense
+2026-01-19,Target,-61.91,USD,Credit Card,Target,expense
+2026-01-01,Shell Gas,-38.02,USD,Credit Card,Shell Gas,expense
+2026-01-11,Target,-68.45,USD,Credit Card,Target,expense
+2026-01-25,Target,-68.98,USD,Credit Card,Target,expense
+2026-01-13,McDonalds,-11.91,USD,Credit Card,McDonalds,expense
+2026-01-12,Target,-61.93,USD,Credit Card,Target,expense
+2026-01-24,CVS Pharmacy,-21.64,USD,Credit Card,CVS Pharmacy,expense
+2026-01-13,McDonalds,-9.98,USD,Credit Card,McDonalds,expense
+2026-01-27,Target,-64.23,USD,Credit Card,Target,expense
+2026-01-23,McDonalds,-15.04,USD,Credit Card,McDonalds,expense
+2026-01-08,Target,-60.15,USD,Credit Card,Target,expense
+2026-01-28,Shell Gas,-36.34,USD,Credit Card,Shell Gas,expense
+2026-01-13,Target,-65.47,USD,Credit Card,Target,expense
+2026-01-27,Target,-68.37,USD,Credit Card,Target,expense
+2026-01-12,Shell Gas,-38.3,USD,Credit Card,Shell Gas,expense
+2026-01-23,McDonalds,-9.41,USD,Credit Card,McDonalds,expense
+2026-01-06,Shell Gas,-43.37,USD,Credit Card,Shell Gas,expense
+2026-01-13,Target,-60.1,USD,Credit Card,Target,expense
+2026-01-21,Shell Gas,-38.15,USD,Credit Card,Shell Gas,expense
+2026-01-27,McDonalds,-13.21,USD,Credit Card,McDonalds,expense
+2026-01-02,Target,-65.99,USD,Credit Card,Target,expense
+2026-01-03,Shell Gas,-35.87,USD,Credit Card,Shell Gas,expense
+2026-01-19,Target,-67.87,USD,Credit Card,Target,expense
+2026-01-16,CVS Pharmacy,-18.15,USD,Credit Card,CVS Pharmacy,expense
+2026-01-21,CVS Pharmacy,-25.57,USD,Credit Card,CVS Pharmacy,expense
+2026-01-05,Shell Gas,-37.55,USD,Credit Card,Shell Gas,expense
+2026-01-18,Target,-62.53,USD,Credit Card,Target,expense
+2026-01-14,CVS Pharmacy,-23.38,USD,Credit Card,CVS Pharmacy,expense
+2026-01-05,CVS Pharmacy,-26.09,USD,Credit Card,CVS Pharmacy,expense
+2026-01-02,McDonalds,-13.97,USD,Credit Card,McDonalds,expense
+2026-01-06,CVS Pharmacy,-21.04,USD,Credit Card,CVS Pharmacy,expense

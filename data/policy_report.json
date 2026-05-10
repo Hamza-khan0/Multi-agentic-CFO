@@ -1,0 +1,26 @@
+{
+  "report_id": "policy_fallback_20260426185224",
+  "period_start": "2025-11-02",
+  "period_end": "2026-02-07",
+  "currency": "USD",
+  "total_income": 5845.0,
+  "total_expenses": 7441.88,
+  "net_cashflow": -1596.88,
+  "total_potential_monthly_savings": 0.0,
+  "total_potential_annual_savings": 0.0,
+  "category_summaries": [
+    {
+      "category": "Unknown",
+      "total_spent": 7441.88,
+      "total_income": 5845.0,
+      "transaction_count": 80,
+      "average_transaction": 93.02,
+      "percentage_of_expenses": 100.0
+    }
+  ],
+  "money_leaks": [],
+  "tax_review_items": [],
+  "recommendations": [],
+  "executive_summary": "This is a deterministic fallback report generated because the LLM analysis failed or was bypassed. It contains basic summaries and deterministic anomaly checks.",
+  "generated_at": "2026-04-26T18:52:24.029907Z"
+}

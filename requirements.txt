@@ -1,0 +1,9 @@
+openai
+pydantic>=2
+pydantic-settings
+pandas
+python-dotenv
+pytest
+typer
+scikit-learn
+
